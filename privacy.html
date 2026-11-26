@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoneyFlow Privacy</title>
+<meta name="description" content="سياسة الخصوصية لتطبيق MoneyFlow">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Reem+Kufi:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <div class="name">MoneyFlow</div>
+      <div class="tag">دفتر حساباتك على الموبايل</div>
+    </div>
+  </header>
+  <nav><a href="./">الدعم</a><a href="privacy.html">سياسة الخصوصية</a></nav>
+
+  <h1>سياسة الخصوصية</h1>
+  <p class="muted">آخر تحديث: 27 نوفمبر 2026</p>
+
+  <p>MoneyFlow تطبيق لإدارة الفلوس الشخصية وحسابات الشركات الصغيرة. السياسة دي بتشرح إيه البيانات اللي التطبيق بيتعامل معاها، وبيعمل بيها إيه.</p>
+
+  <h2>لو بتستخدم التطبيق من غير حساب</h2>
+  <ul>
+    <li>كل اللي بتكتبه (الحسابات، والحركات، والميزانيات، والقروض، والتصنيفات) بيتخزن <strong>على موبايلك بس</strong>، ومش بيتبعت لينا ولا لأي حد.</li>
+    <li>مفيش إعلانات جوه التطبيق. فيه أدوات قياس استخدام بسيطة تقدر تقفلها، وتفاصيلها تحت في "قياس الاستخدام والإعلانات".</li>
+    <li>لو مسحت التطبيق، البيانات بتتمسح معاه. صدّر نسخة CSV الأول لو عايز تحتفظ بيها.</li>
+  </ul>
+
+  <h2>لو عملت حساب واستخدمت المزامنة</h2>
+  <ul>
+    <li>بنخزن <strong>اسمك وإيميلك</strong> عشان تدخل على حسابك من أي موبايل.</li>
+    <li>بنخزن <strong>بياناتك المالية</strong> اللي بتكتبها في التطبيق، عشان تتزامن بين أجهزتك وأعضاء مساحة العمل اللي انت ضيفتهم.</li>
+    <li>البيانات بتتخزن على خوادم Supabase، وكلها متشفّرة وهي رايحة للسيرفر وجاية منه (HTTPS).</li>
+    <li>محدش يقدر يشوف بيانات مساحة عمل غير الأعضاء اللي صاحب المساحة ضافهم، بالصلاحيات اللي هو حددها.</li>
+    <li>لو ربطت مساحة شركة بنظام تاني (زي Odoo)، الحركات بتتبعت وتتسحب من النظام ده بس، وبالإعدادات اللي انت عملتها.</li>
+  </ul>
+
+  <h2>رسايل البنك (أندرويد)</h2>
+  <ul>
+    <li>لو فعّلت <strong>قراءة رسايل البنك</strong> من التطبيق ووافقت على الصلاحية، التطبيق بيقرا رسايل الـ SMS اللي وصلت على موبايلك عشان يلاقي رسايل البنوك والمحافظ (خصم، إيداع، شراء بالكارت، تحويل)، ويطلّع منها المبلغ والجهة والتاريخ ويسجّلها كحركة.</li>
+    <li>الرسايل بتتقري <strong>على موبايلك بس</strong>، ومش بتتبعت لينا ولا لأي حد. اللي بيتزامن (لو عندك حساب) هو الحركة اللي اتسجلت بس، زي أي حركة بتكتبها بإيدك.</li>
+    <li>رسايل الأرقام العادية وأكواد التحقق بنتجاهلها ومش بنخزنها.</li>
+    <li>تقدر توقّف القراءة من المزيد ← رسايل البنك، وتلغي الصلاحية من إعدادات الموبايل في أي وقت.</li>
+  </ul>
+
+  <h2>قياس الاستخدام والإعلانات</h2>
+  <ul>
+    <li>بنستخدم <strong>PostHog</strong> عشان نعرف الميزات اللي الناس بتستخدمها: أحداث زي "سجّل حركة" أو "عمل ميزانية"، من غير المبالغ ولا الأسماء ولا الملاحظات.</li>
+    <li>بنستخدم <strong>Meta App Events</strong> (أداة فيسبوك) عشان نعرف لو إعلاناتنا على فيسبوك وإنستجرام بتجيب ناس تنزّل التطبيق. بيوصل لـ Meta: إن التطبيق اتسطّب واتفتح، وإن حد عمل حساب، وإن حد بدأ يدفع أو اشترك (ومعاه اسم الباقة وسعرها). ومعاهم بيانات الجهاز اللي الأداة بتاخدها، زي معرّف الإعلانات (Advertising ID) ونوع الموبايل ونظامه.</li>
+    <li><strong>مش بيروح لـ Meta</strong> أي حاجة من بياناتك المالية: لا حركات ولا مبالغ ولا حسابات، ولا اسمك ولا إيميلك ولا رقمك.</li>
+    <li>Meta بتتعامل مع البيانات دي حسب <a href="https://www.facebook.com/privacy/policy/">سياسة خصوصية Meta</a>.</li>
+    <li>تقدر تقفل الاتنين من <strong>المزيد ← الأمان والخصوصية ← شارك إحصائيات الاستخدام</strong>، وساعتها التطبيق مش بيشغّلهم خالص. وتقدر كمان تمسح معرّف الإعلانات أو تقفله من إعدادات الموبايل (Google ← الإعلانات).</li>
+  </ul>
+  <h2>الدفع</h2>
+  <ul>
+    <li>على أندرويد، الدفع بالكارت بيتم عن طريق <strong>XPay</strong>: صفحة الكارت بتاعتهم بتفتح جوه التطبيق، وبيانات الكارت بتروح لهم على طول. إحنا <strong>مش بنشوف بيانات الكارت</strong> ولا بنخزنها، وبيوصلنا بس اسمك ورقمك (عشان XPay بيطلبهم) وتأكيد إن الدفع تم عشان نفعّل الباقة.</li>
+    <li>على iOS، الاشتراكات بتتم عن طريق App Store، وبيوصلنا بس إيصال الشراء.</li>
+    <li>الدفع من الموقع بيتم عن طريق Paymob، وبرضه مش بيوصلنا بيانات الكارت.</li>
+  </ul>
+
+  <h2>مش بنعمل الحاجات دي</h2>
+  <ul>
+    <li>مش بنبيع بياناتك، ومش بنشارك بياناتك المالية مع أي معلن. اللي بيروح لـ Meta هو بس اللي مكتوب فوق في "قياس الاستخدام والإعلانات".</li>
+    <li>مش بنستخدم بياناتك المالية في أي حاجة غير إن التطبيق يشتغل.</li>
+  </ul>
+
+  <h2>مسح بياناتك</h2>
+  <ul>
+    <li>من التطبيق: <strong>المزيد ← امسح حسابي</strong>.</li>
+    <li>أو ابعت من نفس الإيميل المسجل بيه الحساب على <a href="mailto:ahmed.mabrouk@hotmail.com?subject=MoneyFlow%20-%20Delete%20my%20account">ahmed.mabrouk@hotmail.com</a>.</li>
+    <li>بنمسح الحساب وكل بياناته من السيرفر خلال 30 يوم. ولو مساحة شركة فيها أعضاء تانيين، البيانات اللي في المساحة بتفضل لصاحبها.</li>
+  </ul>
+
+  <h2>الأطفال</h2>
+  <p>التطبيق مش موجّه للأطفال، ومش بنجمع بيانات من الأطفال عن قصد.</p>
+
+  <h2>التغييرات على السياسة</h2>
+  <p>لو غيّرنا السياسة دي، هنحدّث تاريخ "آخر تحديث" فوق. ولو التغيير كبير، هنبلّغك جوه التطبيق.</p>
+
+  <h2>التواصل</h2>
+  <p>أي سؤال عن الخصوصية: <a href="mailto:ahmed.mabrouk@hotmail.com">ahmed.mabrouk@hotmail.com</a></p>
+
+  <div class="card en">
+    <strong>English summary</strong><br>
+    Without an account, all data stays on your device. There are no ads inside the app.
+    If you create an account, we store your name, email and the financial records you enter on Supabase servers,
+    encrypted in transit (HTTPS), only to sync between your devices and workspace members.
+    We use PostHog for usage analytics (events only, never amounts, names or notes) and Meta App Events
+    to measure our Facebook/Instagram ads: Meta receives app install and open, sign-up, checkout started and
+    subscription (plan and price) events, with device data such as the advertising ID. No financial data,
+    name, email or phone number is sent to Meta. Turn both off in More &gt; Security &amp; privacy &gt; "Share usage statistics".
+    Card payments on Android go through XPay, on iOS through the App Store, and on the website through Paymob;
+    we never see card details.
+    We do not sell your data or share your financial data with advertisers. Delete your account anytime from More &gt; "امسح حسابي",
+    or email <a href="mailto:ahmed.mabrouk@hotmail.com">ahmed.mabrouk@hotmail.com</a>; we delete it within 30 days.
+  </div>
+
+  <footer>
+    © 2026 MoneyFlow · <a href="./">الدعم</a> ·
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">شروط الاستخدام</a>
+  </footer>
+</div>
+</body>
+</html>
