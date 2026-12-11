@@ -36,9 +36,10 @@
 
   <h2>لو عملت حساب واستخدمت المزامنة</h2>
   <ul>
-    <li>بنخزن <strong>اسمك وإيميلك</strong> عشان تدخل على حسابك من أي موبايل.</li>
+    <li>بنخزن <strong>اسمك وإيميلك أو رقم موبايلك</strong> عشان تدخل على حسابك من أي موبايل. كود الدخول بيوصلك في رسالة SMS عن طريق BeOn.</li>
     <li>بنخزن <strong>بياناتك المالية</strong> اللي بتكتبها في التطبيق، عشان تتزامن بين أجهزتك وأعضاء مساحة العمل اللي انت ضيفتهم.</li>
     <li>البيانات بتتخزن على خوادم Supabase، وكلها متشفّرة وهي رايحة للسيرفر وجاية منه (HTTPS).</li>
+    <li>لو صوّرت <strong>إيصال</strong> لحركة، الصورة بتتخزن على Supabase مع الحركة، وبيشوفها أعضاء المساحة بس.</li>
     <li>محدش يقدر يشوف بيانات مساحة عمل غير الأعضاء اللي صاحب المساحة ضافهم، بالصلاحيات اللي هو حددها.</li>
     <li>لو ربطت مساحة شركة بنظام تاني (زي Odoo)، الحركات بتتبعت وتتسحب من النظام ده بس، وبالإعدادات اللي انت عملتها.</li>
   </ul>
@@ -61,8 +62,7 @@
   </ul>
   <h2>الدفع</h2>
   <ul>
-    <li>على أندرويد، الدفع بالكارت بيتم عن طريق <strong>XPay</strong>: صفحة الكارت بتاعتهم بتفتح جوه التطبيق، وبيانات الكارت بتروح لهم على طول. إحنا <strong>مش بنشوف بيانات الكارت</strong> ولا بنخزنها، وبيوصلنا بس اسمك ورقمك (عشان XPay بيطلبهم) وتأكيد إن الدفع تم عشان نفعّل الباقة.</li>
-    <li>على iOS، الاشتراكات بتتم عن طريق App Store، وبيوصلنا بس إيصال الشراء.</li>
+    <li>على أندرويد والآيفون، الدفع بالكارت بيتم عن طريق <strong>XPay</strong>: صفحة الكارت بتاعتهم بتفتح جوه التطبيق، وبيانات الكارت بتروح لهم على طول. إحنا <strong>مش بنشوف بيانات الكارت</strong> ولا بنخزنها، وبيوصلنا بس اسمك ورقمك (عشان XPay بيطلبهم) وتأكيد إن الدفع تم عشان نفعّل الباقة.</li>
     <li>الدفع من الموقع بيتم عن طريق Paymob، وبرضه مش بيوصلنا بيانات الكارت.</li>
   </ul>
 
@@ -91,13 +91,13 @@
   <div class="card en">
     <strong>English summary</strong><br>
     Without an account, all data stays on your device. There are no ads inside the app.
-    If you create an account, we store your name, email and the financial records you enter on Supabase servers,
+    If you create an account, we store your name, email or mobile number, the financial records you enter and any receipt photos you attach on Supabase servers,
     encrypted in transit (HTTPS), only to sync between your devices and workspace members.
     We use PostHog for usage analytics (events only, never amounts, names or notes) and Meta App Events
     to measure our Facebook/Instagram ads: Meta receives app install and open, sign-up, checkout started and
     subscription (plan and price) events, with device data such as the advertising ID. No financial data,
     name, email or phone number is sent to Meta. Turn both off in More &gt; Security &amp; privacy &gt; "Share usage statistics".
-    Card payments on Android go through XPay, on iOS through the App Store, and on the website through Paymob;
+    Card payments on Android and iOS go through XPay, and on the website through Paymob;
     we never see card details.
     We do not sell your data or share your financial data with advertisers. Delete your account anytime from More &gt; "امسح حسابي",
     or email <a href="mailto:ahmed.mabrouk@hotmail.com">ahmed.mabrouk@hotmail.com</a>; we delete it within 30 days.
