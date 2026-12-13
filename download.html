@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حمّل MoneyFlow</title>
+<meta name="description" content="حمّل تطبيق MoneyFlow على الآيفون أو أندرويد">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Reem+Kufi:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .stores { display: flex; flex-direction: column; gap: 12px; margin: 24px 0; }
+  .store { display: block; text-align: center; padding: 16px; border-radius: 14px; font-weight: 600;
+           text-decoration: none; background: #5B3FD9; color: #fff; font-size: 1.1rem; }
+  .store.alt { background: #fff; color: #5B3FD9; border: 2px solid #5B3FD9; }
+</style>
+<script>
+  // الموبايل بيروح لمتجره على طول، والكمبيوتر بيشوف الزرارين.
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var android = /Android/i.test(ua);
+    if (ios) location.replace("https://apps.apple.com/eg/app/moneyflow-eg/id6830219469");
+    else if (android) location.replace("https://play.google.com/store/apps/details?id=app.moneyflow.finance");
+  })();
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <div class="name">MoneyFlow</div>
+      <div class="tag">دفتر حساباتك على الموبايل</div>
+    </div>
+  </header>
+  <nav><a href="./">الدعم</a><a href="privacy.html">سياسة الخصوصية</a></nav>
+
+  <h1>حمّل MoneyFlow</h1>
+  <p class="muted">حسابات بيتك وشغلك في مكان واحد: الفروع، والمشاريع، وكل موظف بصلاحيته. مجاني لحد 100 حركة.</p>
+
+  <div class="stores">
+    <a class="store" href="https://apps.apple.com/eg/app/moneyflow-eg/id6830219469">حمّله من App Store (آيفون)</a>
+    <a class="store alt" href="https://play.google.com/store/apps/details?id=app.moneyflow.finance">حمّله من Google Play (أندرويد)</a>
+  </div>
+</div>
+</body>
+</html>
